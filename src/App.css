@@ -1,0 +1,46 @@
+.hero-content-wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 80rem;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 0;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+@media (min-width: 640px) {
+  .hero-content-wrap {
+    padding: 4rem 2rem 0;
+  }
+}
+
+.hero-character {
+  position: absolute;
+  right: 6%;
+  top: 53%;
+  transform: translateY(-50%);
+  width: clamp(320px, 40vw, 640px);
+  height: clamp(400px, 82vh, 760px);
+  z-index: 1;
+  pointer-events: auto;
+}
+
+@media (max-width: 768px) {
+  .hero-content-wrap {
+    align-items: flex-end;
+    padding-top: 55vh;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-character {
+    right: auto;
+    left: 50%;
+    top: 10%;
+    transform: translateX(-50%);
+    width: 80vw;
+    height: 45vh;
+  }
+}
